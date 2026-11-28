@@ -5,8 +5,8 @@
     2026,
     2027
   ],
-  "updatedAt": "2026-11-21T08:23:00Z",
-  "lastUpdated": "2026-11-21",
+  "updatedAt": "2026-11-28T10:00:00Z",
+  "lastUpdated": "2026-11-28",
   "federal": {
     "2026": {
       "deflator": 2.842,
@@ -216,7 +216,7 @@
       "popular": true,
       "k2026": 2.9323,
       "k2027": 3.0495,
-      "k2027Status": "draft",
+      "k2027Status": "approved",
       "pm2026": 25342,
       "pm2027": 26432,
       "pm2027Confirmed": true,
@@ -237,7 +237,7 @@
         },
         "2027": {
           "k": 3.0495,
-          "status": "draft",
+          "status": "approved",
           "pm": 26432,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -253,7 +253,7 @@
       "popular": true,
       "k2026": 2.9323,
       "k2027": 3.0495,
-      "k2027Status": "draft",
+      "k2027Status": "approved",
       "pm2026": 20286,
       "pm2027": 21280,
       "pm2027Confirmed": true,
@@ -274,7 +274,7 @@
         },
         "2027": {
           "k": 3.0495,
-          "status": "draft",
+          "status": "approved",
           "pm": 21280,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -454,8 +454,8 @@
       },
       "popular": false,
       "k2026": 2.4924,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 2.8554,
+      "k2027Status": "approved",
       "pm2026": 16856,
       "pm2027": 18002,
       "pm2027Confirmed": true,
@@ -473,8 +473,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 2.8554,
+          "status": "approved",
           "pm": 18002,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -835,8 +835,8 @@
       },
       "popular": false,
       "k2026": 4.499,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 6.098,
+      "k2027Status": "approved",
       "pm2026": 28598,
       "pm2027": 30543,
       "pm2027Confirmed": true,
@@ -855,8 +855,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 6.098,
+          "status": "approved",
           "pm": 30543,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -1186,8 +1186,8 @@
       },
       "popular": true,
       "k2026": 8.0,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 8.7,
+      "k2027Status": "approved",
       "pm2026": 18181,
       "pm2027": 19418,
       "pm2027Confirmed": true,
@@ -1206,8 +1206,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 8.7,
+          "status": "approved",
           "pm": 19418,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -1223,7 +1223,7 @@
       "popular": false,
       "k2026": 3.2326,
       "k2027": 3.355,
-      "k2027Status": "draft",
+      "k2027Status": "approved",
       "pm2026": 21022,
       "pm2027": 22452,
       "pm2027Confirmed": false,
@@ -1242,7 +1242,7 @@
         },
         "2027": {
           "k": 3.355,
-          "status": "draft",
+          "status": "approved",
           "pm": 22452,
           "pmConfirmed": false,
           "kPm": 1.0
@@ -1291,8 +1291,8 @@
       },
       "popular": false,
       "k2026": 4.06,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 4.77,
+      "k2027Status": "approved",
       "pm2026": 22537,
       "pm2027": 24070,
       "pm2027Confirmed": false,
@@ -1310,8 +1310,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 4.77,
+          "status": "approved",
           "pm": 24070,
           "pmConfirmed": false,
           "kPm": 1.0
@@ -1395,8 +1395,8 @@
       },
       "popular": false,
       "k2026": 3.775,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 5.047,
+      "k2027Status": "approved",
       "pm2026": 21780,
       "pm2027": 23261,
       "pm2027Confirmed": true,
@@ -1413,8 +1413,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 5.047,
+          "status": "approved",
           "pm": 23261,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -1717,8 +1717,8 @@
       },
       "popular": false,
       "k2026": 3.587,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 3.6749,
+      "k2027Status": "draft",
       "pm2026": 20075,
       "pm2027": 21441,
       "pm2027Confirmed": true,
@@ -1736,8 +1736,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 3.6749,
+          "status": "draft",
           "pm": 21441,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -2045,8 +2045,8 @@
       },
       "popular": false,
       "k2026": 4.5,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 4.5,
+      "k2027Status": "approved",
       "pm2026": 26406,
       "pm2027": 27462,
       "pm2027Confirmed": true,
@@ -2063,8 +2063,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 4.5,
+          "status": "approved",
           "pm": 27462,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -2147,8 +2147,8 @@
       },
       "popular": true,
       "k2026": 3.3103,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 3.3981,
+      "k2027Status": "approved",
       "pm2026": 18560,
       "pm2027": 19822,
       "pm2027Confirmed": true,
@@ -2166,8 +2166,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 3.3981,
+          "status": "approved",
           "pm": 19822,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -2720,8 +2720,8 @@
       },
       "popular": false,
       "k2026": 3.425,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 4.388,
+      "k2027Status": "draft",
       "pm2026": 18939,
       "pm2027": 20227,
       "pm2027Confirmed": true,
@@ -2738,8 +2738,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 4.388,
+          "status": "draft",
           "pm": 20227,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -2919,8 +2919,8 @@
       },
       "popular": true,
       "k2026": 4.284,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 3.565,
+      "k2027Status": "approved",
       "pm2026": 22102,
       "pm2027": 22986,
       "pm2027Confirmed": true,
@@ -2941,8 +2941,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 3.565,
+          "status": "approved",
           "pm": 22986,
           "pmConfirmed": true,
           "kPm": 1.0
