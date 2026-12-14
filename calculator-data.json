@@ -5,8 +5,8 @@
     2026,
     2027
   ],
-  "updatedAt": "2026-12-01T09:15:00Z",
-  "lastUpdated": "2026-12-01",
+  "updatedAt": "2026-12-14T12:04:45Z",
+  "lastUpdated": "2026-12-14",
   "federal": {
     "2026": {
       "deflator": 2.842,
@@ -372,8 +372,8 @@
       },
       "popular": false,
       "k2026": 3.9647,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 4.474,
+      "k2027Status": "approved",
       "pm2026": 19318,
       "pm2027": 20632,
       "pm2027Confirmed": true,
@@ -387,8 +387,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 4.474,
+          "status": "approved",
           "pm": 20632,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -403,11 +403,11 @@
       },
       "popular": false,
       "k2026": 2.4,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 5.0,
+      "k2027Status": "approved",
       "pm2026": 16288,
       "pm2027": 17395,
-      "pm2027Confirmed": false,
+      "pm2027Confirmed": true,
       "kPm2027": 1.0,
       "years": {
         "2026": {
@@ -418,10 +418,10 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 5.0,
+          "status": "approved",
           "pm": 17395,
-          "pmConfirmed": false,
+          "pmConfirmed": true,
           "kPm": 1.0
         }
       }
@@ -434,11 +434,11 @@
       },
       "popular": false,
       "k2026": 2.25,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 3.3,
+      "k2027Status": "approved",
       "pm2026": 17992,
       "pm2027": 19216,
-      "pm2027Confirmed": false,
+      "pm2027Confirmed": true,
       "kPm2027": 1.0,
       "years": {
         "2026": {
@@ -449,10 +449,10 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 3.3,
+          "status": "approved",
           "pm": 19216,
-          "pmConfirmed": false,
+          "pmConfirmed": true,
           "kPm": 1.0
         }
       }
@@ -500,11 +500,11 @@
       },
       "popular": false,
       "k2026": 3.682,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 3.682,
+      "k2027Status": "approved",
       "pm2026": 20644,
       "pm2027": 22047,
-      "pm2027Confirmed": false,
+      "pm2027Confirmed": true,
       "kPm2027": 1.0,
       "years": {
         "2026": {
@@ -515,10 +515,10 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 3.682,
+          "status": "approved",
           "pm": 22047,
-          "pmConfirmed": false,
+          "pmConfirmed": true,
           "kPm": 1.0
         }
       }
@@ -531,8 +531,8 @@
       },
       "popular": false,
       "k2026": 2.3,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 2.5,
+      "k2027Status": "approved",
       "pm2026": 17234,
       "pm2027": 18407,
       "pm2027Confirmed": true,
@@ -549,8 +549,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 2.5,
+          "status": "approved",
           "pm": 18407,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -565,11 +565,11 @@
       },
       "popular": false,
       "k2026": 1.96,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 1.96,
+      "k2027Status": "approved",
       "pm2026": 17803,
       "pm2027": 19013,
-      "pm2027Confirmed": false,
+      "pm2027Confirmed": true,
       "kPm2027": 1.0,
       "years": {
         "2026": {
@@ -580,10 +580,10 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 1.96,
+          "status": "approved",
           "pm": 19013,
-          "pmConfirmed": false,
+          "pmConfirmed": true,
           "kPm": 1.0
         }
       }
@@ -596,8 +596,8 @@
       },
       "popular": false,
       "k2026": 3.3,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 3.3,
+      "k2027Status": "approved",
       "pm2026": 20265,
       "pm2027": 21643,
       "pm2027Confirmed": true,
@@ -611,8 +611,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 3.3,
+          "status": "approved",
           "pm": 21643,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -627,11 +627,11 @@
       },
       "popular": false,
       "k2026": 1.5,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 2.442,
+      "k2027Status": "approved",
       "pm2026": 18560,
       "pm2027": 19822,
-      "pm2027Confirmed": false,
+      "pm2027Confirmed": true,
       "kPm2027": 1.0,
       "years": {
         "2026": {
@@ -642,10 +642,10 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 2.442,
+          "status": "approved",
           "pm": 19822,
-          "pmConfirmed": false,
+          "pmConfirmed": true,
           "kPm": 1.0
         }
       }
@@ -658,8 +658,8 @@
       },
       "popular": false,
       "k2026": 2.3,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 2.3,
+      "k2027Status": "approved",
       "pm2026": 17803,
       "pm2027": 19013,
       "pm2027Confirmed": true,
@@ -673,8 +673,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 2.3,
+          "status": "approved",
           "pm": 19013,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -689,12 +689,12 @@
       },
       "popular": false,
       "k2026": 3.4,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 4.12,
+      "k2027Status": "approved",
       "pm2026": 21022,
       "pm2027": 22452,
       "pm2027Confirmed": true,
-      "kPm2027": 1.0,
+      "kPm2027": 3.9,
       "northZones": true,
       "years": {
         "2026": {
@@ -705,12 +705,17 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 4.12,
+          "status": "approved",
           "pm": 22452,
           "pmConfirmed": true,
-          "kPm": 1.0
+          "kPm": 3.9,
+          "kPersonal": 4.5
         }
+      },
+      "note": {
+        "ru": "Закон Республики Карелия от 23.10.2026 № 3211-ЗРК: на 2027 г. коэфф. патента 4,12 (организации/ИП) и 4,5 (физлица); коэфф. к ПМ 3,9 (87 562,80 ₽/чел).",
+        "tg": "Қонуни Ҷумҳурии Карелия аз 23.10.2026 № 3211-ЗРК: барои соли 2027 коэфф. патент 4,12 (ширкат/СИ) ва 4,5 (шахсони воқеӣ); коэфф. ба ҲАЗ 3,9 (87 562,80 ₽/нафар)."
       }
     },
     {
@@ -721,11 +726,11 @@
       },
       "popular": false,
       "k2026": 2.65,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 2.9766,
+      "k2027Status": "approved",
       "pm2026": 21780,
       "pm2027": 23261,
-      "pm2027Confirmed": false,
+      "pm2027Confirmed": true,
       "kPm2027": 1.0,
       "northZones": true,
       "years": {
@@ -737,10 +742,10 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 2.9766,
+          "status": "approved",
           "pm": 23261,
-          "pmConfirmed": false,
+          "pmConfirmed": true,
           "kPm": 1.0
         }
       }
@@ -753,8 +758,8 @@
       },
       "popular": false,
       "k2026": 3.5,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 3.5,
+      "k2027Status": "approved",
       "pm2026": 18371,
       "pm2027": 19620,
       "pm2027Confirmed": true,
@@ -768,8 +773,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 3.5,
+          "status": "approved",
           "pm": 19620,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -815,8 +820,8 @@
       },
       "popular": false,
       "k2026": 2.1,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 2.3,
+      "k2027Status": "approved",
       "pm2026": 16098,
       "pm2027": 17193,
       "pm2027Confirmed": true,
@@ -830,8 +835,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 2.3,
+          "status": "approved",
           "pm": 17193,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -882,8 +887,8 @@
       },
       "popular": false,
       "k2026": 2.4,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 2.5,
+      "k2027Status": "approved",
       "pm2026": 17045,
       "pm2027": 18204,
       "pm2027Confirmed": true,
@@ -897,8 +902,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 2.5,
+          "status": "approved",
           "pm": 18204,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -949,8 +954,8 @@
       },
       "popular": false,
       "k2026": 1.913,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 3.252,
+      "k2027Status": "approved",
       "pm2026": 19128,
       "pm2027": 20429,
       "pm2027Confirmed": true,
@@ -964,8 +969,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 3.252,
+          "status": "approved",
           "pm": 20429,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -980,8 +985,8 @@
       },
       "popular": false,
       "k2026": 2.43,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 2.512,
+      "k2027Status": "approved",
       "pm2026": 16856,
       "pm2027": 18002,
       "pm2027Confirmed": true,
@@ -995,8 +1000,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 2.512,
+          "status": "approved",
           "pm": 18002,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -1011,8 +1016,8 @@
       },
       "popular": false,
       "k2026": 3.0,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 3.0,
+      "k2027Status": "approved",
       "pm2026": 19318,
       "pm2027": 20632,
       "pm2027Confirmed": true,
@@ -1026,8 +1031,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 3.0,
+          "status": "approved",
           "pm": 20632,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -1073,11 +1078,11 @@
       },
       "popular": false,
       "k2026": 2.825,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 2.825,
+      "k2027Status": "approved",
       "pm2026": 16477,
       "pm2027": 17597,
-      "pm2027Confirmed": false,
+      "pm2027Confirmed": true,
       "kPm2027": 1.0,
       "years": {
         "2026": {
@@ -1088,10 +1093,10 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 2.825,
+          "status": "approved",
           "pm": 17597,
-          "pmConfirmed": false,
+          "pmConfirmed": true,
           "kPm": 1.0
         }
       }
@@ -1104,8 +1109,8 @@
       },
       "popular": false,
       "k2026": 2.5,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 2.65,
+      "k2027Status": "approved",
       "pm2026": 16856,
       "pm2027": 18002,
       "pm2027Confirmed": true,
@@ -1119,8 +1124,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 2.65,
+          "status": "approved",
           "pm": 18002,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -1135,8 +1140,8 @@
       },
       "popular": false,
       "k2026": 4.76,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 4.78,
+      "k2027Status": "approved",
       "pm2026": 22159,
       "pm2027": 23666,
       "pm2027Confirmed": true,
@@ -1150,8 +1155,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 4.78,
+          "status": "approved",
           "pm": 23666,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -1166,11 +1171,11 @@
       },
       "popular": false,
       "k2026": 4.1,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 4.1,
+      "k2027Status": "approved",
       "pm2026": 33333,
       "pm2027": 35600,
-      "pm2027Confirmed": false,
+      "pm2027Confirmed": true,
       "kPm2027": 1.0,
       "years": {
         "2026": {
@@ -1181,10 +1186,10 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 4.1,
+          "status": "approved",
           "pm": 35600,
-          "pmConfirmed": false,
+          "pmConfirmed": true,
           "kPm": 1.0
         }
       }
@@ -1237,7 +1242,7 @@
       "k2027Status": "approved",
       "pm2026": 21022,
       "pm2027": 22452,
-      "pm2027Confirmed": false,
+      "pm2027Confirmed": true,
       "kPm2027": 1.0,
       "aliases": [
         "Красноярск"
@@ -1255,7 +1260,7 @@
           "k": 3.355,
           "status": "approved",
           "pm": 22452,
-          "pmConfirmed": false,
+          "pmConfirmed": true,
           "kPm": 1.0
         }
       }
@@ -1268,11 +1273,11 @@
       },
       "popular": false,
       "k2026": 2.4044,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 3.2435,
+      "k2027Status": "approved",
       "pm2026": 17424,
       "pm2027": 18609,
-      "pm2027Confirmed": false,
+      "pm2027Confirmed": true,
       "kPm2027": 1.0,
       "aliases": [
         "Пермь"
@@ -1286,12 +1291,17 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 3.2435,
+          "status": "approved",
           "pm": 18609,
-          "pmConfirmed": false,
-          "kPm": 1.0
+          "pmConfirmed": true,
+          "kPm": 1.0,
+          "kPersonal": 3.2484
         }
+      },
+      "note": {
+        "ru": "На 2027 г. установлены дифференцированные коэффициенты патента: 3,2435 (организации/ИП) и 3,2484 (физлица).",
+        "tg": "Барои соли 2027 коэффисиентҳои патент тасдиқ шудаанд: 3,2435 (ширкат/СИ) ва 3,2484 (шахсони воқеӣ)."
       }
     },
     {
@@ -1306,7 +1316,7 @@
       "k2027Status": "approved",
       "pm2026": 22537,
       "pm2027": 24070,
-      "pm2027Confirmed": false,
+      "pm2027Confirmed": true,
       "kPm2027": 1.0,
       "aliases": [
         "Владивосток",
@@ -1324,7 +1334,7 @@
           "k": 4.77,
           "status": "approved",
           "pm": 24070,
-          "pmConfirmed": false,
+          "pmConfirmed": true,
           "kPm": 1.0
         }
       }
@@ -1337,8 +1347,8 @@
       },
       "popular": false,
       "k2026": 2.5,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 2.7,
+      "k2027Status": "approved",
       "pm2026": 17045,
       "pm2027": 18204,
       "pm2027Confirmed": true,
@@ -1356,8 +1366,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 2.7,
+          "status": "approved",
           "pm": 18204,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -1372,11 +1382,11 @@
       },
       "popular": false,
       "k2026": 3.1,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 3.1,
+      "k2027Status": "approved",
       "pm2026": 23106,
       "pm2027": 24677,
-      "pm2027Confirmed": false,
+      "pm2027Confirmed": true,
       "kPm2027": 1.0,
       "aliases": [
         "Хабаровск"
@@ -1390,10 +1400,10 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 3.1,
+          "status": "approved",
           "pm": 24677,
-          "pmConfirmed": false,
+          "pmConfirmed": true,
           "kPm": 1.0
         }
       }
@@ -1440,11 +1450,11 @@
       },
       "popular": false,
       "k2026": 3.0,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 3.0,
+      "k2027Status": "approved",
       "pm2026": 21969,
       "pm2027": 23463,
-      "pm2027Confirmed": false,
+      "pm2027Confirmed": true,
       "kPm2027": 1.0,
       "years": {
         "2026": {
@@ -1455,10 +1465,10 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 3.0,
+          "status": "approved",
           "pm": 23463,
-          "pmConfirmed": false,
+          "pmConfirmed": true,
           "kPm": 1.0
         }
       }
@@ -1471,8 +1481,8 @@
       },
       "popular": false,
       "k2026": 2.056,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 2.077,
+      "k2027Status": "approved",
       "pm2026": 18371,
       "pm2027": 19620,
       "pm2027Confirmed": true,
@@ -1486,8 +1496,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 2.077,
+          "status": "approved",
           "pm": 19620,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -1502,11 +1512,11 @@
       },
       "popular": false,
       "k2026": 2.432,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 2.573,
+      "k2027Status": "approved",
       "pm2026": 15909,
       "pm2027": 16991,
-      "pm2027Confirmed": false,
+      "pm2027Confirmed": true,
       "kPm2027": 1.0,
       "years": {
         "2026": {
@@ -1517,10 +1527,10 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 2.573,
+          "status": "approved",
           "pm": 16991,
-          "pmConfirmed": false,
+          "pmConfirmed": true,
           "kPm": 1.0
         }
       }
@@ -1533,11 +1543,11 @@
       },
       "popular": false,
       "k2026": 2.85626,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 2.8479,
+      "k2027Status": "approved",
       "pm2026": 17424,
       "pm2027": 18609,
-      "pm2027Confirmed": false,
+      "pm2027Confirmed": true,
       "kPm2027": 1.0,
       "years": {
         "2026": {
@@ -1548,10 +1558,10 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 2.8479,
+          "status": "approved",
           "pm": 18609,
-          "pmConfirmed": false,
+          "pmConfirmed": true,
           "kPm": 1.0
         }
       }
@@ -1564,8 +1574,8 @@
       },
       "popular": false,
       "k2026": 3.21,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 3.2,
+      "k2027Status": "approved",
       "pm2026": 18371,
       "pm2027": 19620,
       "pm2027Confirmed": true,
@@ -1582,8 +1592,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 3.2,
+          "status": "approved",
           "pm": 19620,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -1598,8 +1608,8 @@
       },
       "popular": false,
       "k2026": 2.9,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 3.1,
+      "k2027Status": "approved",
       "pm2026": 16288,
       "pm2027": 17395,
       "pm2027Confirmed": true,
@@ -1616,8 +1626,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 3.1,
+          "status": "approved",
           "pm": 17395,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -1632,8 +1642,8 @@
       },
       "popular": false,
       "k2026": 5.8644,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 6.099,
+      "k2027Status": "approved",
       "pm2026": 19128,
       "pm2027": 20429,
       "pm2027Confirmed": true,
@@ -1647,8 +1657,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 6.099,
+          "status": "approved",
           "pm": 20429,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -1663,8 +1673,8 @@
       },
       "popular": false,
       "k2026": 3.35,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 3.6,
+      "k2027Status": "approved",
       "pm2026": 16666,
       "pm2027": 17800,
       "pm2027Confirmed": true,
@@ -1681,8 +1691,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 3.6,
+          "status": "approved",
           "pm": 17800,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -1697,8 +1707,8 @@
       },
       "popular": false,
       "k2026": 5.8645,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 6.1987,
+      "k2027Status": "approved",
       "pm2026": 17803,
       "pm2027": 19013,
       "pm2027Confirmed": true,
@@ -1712,8 +1722,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 6.1987,
+          "status": "approved",
           "pm": 19013,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -1728,8 +1738,8 @@
       },
       "popular": false,
       "k2026": 3.587,
-      "k2027": 3.6749,
-      "k2027Status": "draft",
+      "k2027": 3.675,
+      "k2027Status": "approved",
       "pm2026": 20075,
       "pm2027": 21441,
       "pm2027Confirmed": true,
@@ -1747,8 +1757,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": 3.6749,
-          "status": "draft",
+          "k": 3.675,
+          "status": "approved",
           "pm": 21441,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -1763,11 +1773,11 @@
       },
       "popular": false,
       "k2026": 3.2,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 3.3,
+      "k2027Status": "approved",
       "pm2026": 19507,
       "pm2027": 20834,
-      "pm2027Confirmed": false,
+      "pm2027Confirmed": true,
       "kPm2027": 1.0,
       "aliases": [
         "Калининград"
@@ -1781,10 +1791,10 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 3.3,
+          "status": "approved",
           "pm": 20834,
-          "pmConfirmed": false,
+          "pmConfirmed": true,
           "kPm": 1.0
         }
       }
@@ -1831,8 +1841,8 @@
       },
       "popular": false,
       "k2026": 2.471,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 2.717,
+      "k2027Status": "approved",
       "pm2026": 17234,
       "pm2027": 18407,
       "pm2027Confirmed": true,
@@ -1851,8 +1861,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 2.717,
+          "status": "approved",
           "pm": 18407,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -1867,8 +1877,8 @@
       },
       "popular": false,
       "k2026": 2.32,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 2.48,
+      "k2027Status": "approved",
       "pm2026": 16856,
       "pm2027": 18002,
       "pm2027Confirmed": true,
@@ -1882,8 +1892,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 2.48,
+          "status": "approved",
           "pm": 18002,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -1898,8 +1908,8 @@
       },
       "popular": false,
       "k2026": 2.531,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 3.062,
+      "k2027Status": "approved",
       "pm2026": 17424,
       "pm2027": 18609,
       "pm2027Confirmed": true,
@@ -1913,8 +1923,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 3.062,
+          "status": "approved",
           "pm": 18609,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -1929,8 +1939,8 @@
       },
       "popular": false,
       "k2026": 4.5,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 4.5,
+      "k2027Status": "approved",
       "pm2026": 17803,
       "pm2027": 19013,
       "pm2027Confirmed": true,
@@ -1944,8 +1954,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 4.5,
+          "status": "approved",
           "pm": 19013,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -1960,8 +1970,8 @@
       },
       "popular": false,
       "k2026": 3.07,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 3.4217,
+      "k2027Status": "approved",
       "pm2026": 16477,
       "pm2027": 17597,
       "pm2027Confirmed": true,
@@ -1975,8 +1985,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 3.4217,
+          "status": "approved",
           "pm": 17597,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -1991,8 +2001,8 @@
       },
       "popular": false,
       "k2026": 6.426,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 8.8,
+      "k2027Status": "approved",
       "pm2026": 15719,
       "pm2027": 16788,
       "pm2027Confirmed": true,
@@ -2009,8 +2019,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 8.8,
+          "status": "approved",
           "pm": 16788,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -2025,11 +2035,11 @@
       },
       "popular": false,
       "k2026": 3.7,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 3.7,
+      "k2027Status": "approved",
       "pm2026": 32954,
       "pm2027": 35195,
-      "pm2027Confirmed": false,
+      "pm2027Confirmed": true,
       "kPm2027": 1.0,
       "years": {
         "2026": {
@@ -2040,10 +2050,10 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 3.7,
+          "status": "approved",
           "pm": 35195,
-          "pmConfirmed": false,
+          "pmConfirmed": true,
           "kPm": 1.0
         }
       }
@@ -2090,11 +2100,11 @@
       },
       "popular": false,
       "k2026": 3.46,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 3.42,
+      "k2027Status": "approved",
       "pm2026": 17803,
       "pm2027": 19013,
-      "pm2027Confirmed": false,
+      "pm2027Confirmed": true,
       "kPm2027": 1.0,
       "aliases": [
         "Нижний Новгород"
@@ -2108,10 +2118,10 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 3.42,
+          "status": "approved",
           "pm": 19013,
-          "pmConfirmed": false,
+          "pmConfirmed": true,
           "kPm": 1.0
         }
       }
@@ -2129,7 +2139,7 @@
       "pm2026": 18560,
       "pm2027": 19822,
       "pm2027Confirmed": true,
-      "kPm2027": 1.0,
+      "kPm2027": 1.1,
       "aliases": [
         "Великий Новгород"
       ],
@@ -2146,8 +2156,12 @@
           "status": "approved",
           "pm": 19822,
           "pmConfirmed": true,
-          "kPm": 1.0
+          "kPm": 1.1
         }
+      },
+      "note": {
+        "ru": "По Областному закону от 27.11.2026 № 26-ОЗ коэффициент к ПМ на 2027 г. составляет 1,1 (21 804,20 ₽/чел).",
+        "tg": "Тибқи Қонуни вилоятӣ аз 27.11.2026 № 26-ОЗ коэффисиент ба ҲАЗ барои соли 2027 баробари 1,1 аст (21 804,20 ₽/нафар)."
       }
     },
     {
@@ -2193,8 +2207,8 @@
       },
       "popular": false,
       "k2026": 2.685,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 2.84,
+      "k2027Status": "approved",
       "pm2026": 16477,
       "pm2027": 17597,
       "pm2027Confirmed": true,
@@ -2211,8 +2225,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 2.84,
+          "status": "approved",
           "pm": 17597,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -2227,8 +2241,8 @@
       },
       "popular": false,
       "k2026": 2.24,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 2.33,
+      "k2027Status": "approved",
       "pm2026": 16477,
       "pm2027": 17597,
       "pm2027Confirmed": true,
@@ -2245,8 +2259,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 2.33,
+          "status": "approved",
           "pm": 17597,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -2261,8 +2275,8 @@
       },
       "popular": false,
       "k2026": 2.69,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 2.67,
+      "k2027Status": "approved",
       "pm2026": 17613,
       "pm2027": 18811,
       "pm2027Confirmed": true,
@@ -2276,8 +2290,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 2.67,
+          "status": "approved",
           "pm": 18811,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -2292,11 +2306,11 @@
       },
       "popular": false,
       "k2026": 2.7,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 2.8,
+      "k2027Status": "approved",
       "pm2026": 15909,
       "pm2027": 16991,
-      "pm2027Confirmed": false,
+      "pm2027Confirmed": true,
       "kPm2027": 1.0,
       "aliases": [
         "Пенза"
@@ -2310,10 +2324,10 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 2.8,
+          "status": "approved",
           "pm": 16991,
-          "pmConfirmed": false,
+          "pmConfirmed": true,
           "kPm": 1.0
         }
       }
@@ -2326,8 +2340,8 @@
       },
       "popular": false,
       "k2026": 3.197,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 3.389,
+      "k2027Status": "approved",
       "pm2026": 18750,
       "pm2027": 20025,
       "pm2027Confirmed": true,
@@ -2341,8 +2355,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 3.389,
+          "status": "approved",
           "pm": 20025,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -2361,7 +2375,7 @@
       "k2027Status": "approved",
       "pm2026": 17803,
       "pm2027": 19013,
-      "pm2027Confirmed": false,
+      "pm2027Confirmed": true,
       "kPm2027": 1.0,
       "aliases": [
         "Ростов-на-Дону",
@@ -2379,7 +2393,7 @@
           "k": 3.0,
           "status": "approved",
           "pm": 19013,
-          "pmConfirmed": false,
+          "pmConfirmed": true,
           "kPm": 1.0
         }
       }
@@ -2392,8 +2406,8 @@
       },
       "popular": false,
       "k2026": 2.87,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 3.76,
+      "k2027Status": "approved",
       "pm2026": 16856,
       "pm2027": 18002,
       "pm2027Confirmed": true,
@@ -2410,12 +2424,17 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 3.76,
+          "status": "approved",
           "pm": 18002,
           "pmConfirmed": true,
-          "kPm": 1.0
+          "kPm": 1.0,
+          "kPersonal": 4.0
         }
+      },
+      "note": {
+        "ru": "По Закону от 30.11.2026 № 67-ОЗ на 2027 г.: 3,76 (организации/ИП) и 4,0 (физлица).",
+        "tg": "Тибқи Қонун аз 30.11.2026 № 67-ОЗ барои соли 2027: 3,76 (ширкат/СИ) ва 4,0 (шахсони воқеӣ)."
       }
     },
     {
@@ -2530,12 +2549,12 @@
       },
       "popular": true,
       "k2026": 2.7856,
-      "k2027": 3.0495,
+      "k2027": 3.04946,
       "k2027Status": "approved",
       "pm2026": 18750,
       "pm2027": 20025,
       "pm2027Confirmed": true,
-      "kPm2027": 1.0,
+      "kPm2027": 2.0,
       "aliases": [
         "Екатеринбург",
         "ЕКБ",
@@ -2550,12 +2569,16 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": 3.0495,
+          "k": 3.04946,
           "status": "approved",
           "pm": 20025,
           "pmConfirmed": true,
-          "kPm": 1.0
+          "kPm": 2.0
         }
+      },
+      "note": {
+        "ru": "По Закону Свердловской области от 20.11.2026 № 88-ОЗ на 2027 г.: коэфф. патента 3,04946 и коэфф. к ПМ 2,0 (40 050 ₽/чел).",
+        "tg": "Тибқи Қонуни вилояти Свердловск аз 20.11.2026 № 88-ОЗ барои соли 2027: коэфф. патент 3,04946 ва коэфф. ба ҲАЗ 2,0 (40 050 ₽/нафар)."
       }
     },
     {
@@ -2566,8 +2589,8 @@
       },
       "popular": false,
       "k2026": 2.7014,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 2.7661,
+      "k2027Status": "approved",
       "pm2026": 18750,
       "pm2027": 20025,
       "pm2027Confirmed": true,
@@ -2581,8 +2604,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 2.7661,
+          "status": "approved",
           "pm": 20025,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -2597,12 +2620,12 @@
       },
       "popular": false,
       "k2026": 2.4044,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 2.8498,
+      "k2027Status": "approved",
       "pm2026": 15719,
       "pm2027": 16788,
       "pm2027Confirmed": true,
-      "kPm2027": 1.0,
+      "kPm2027": 4.0,
       "years": {
         "2026": {
           "k": 2.4044,
@@ -2612,12 +2635,16 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 2.8498,
+          "status": "approved",
           "pm": 16788,
           "pmConfirmed": true,
-          "kPm": 1.0
+          "kPm": 4.0
         }
+      },
+      "note": {
+        "ru": "Законами Тамбовской области от 27.11.2026 № 6-З и № 7-З на 2027 г. установлены: коэфф. патента 2,8498 и коэфф. к ПМ 4,0 (67 152 ₽/чел).",
+        "tg": "Бо қонунҳои вилояти Тамбов аз 27.11.2026 № 6-З ва № 7-З барои соли 2027: коэфф. патент 2,8498 ва коэфф. ба ҲАЗ 4,0 (67 152 ₽/нафар)."
       }
     },
     {
@@ -2628,12 +2655,12 @@
       },
       "popular": false,
       "k2026": 5.914,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 7.112,
+      "k2027Status": "approved",
       "pm2026": 18560,
       "pm2027": 19822,
       "pm2027Confirmed": true,
-      "kPm2027": 1.0,
+      "kPm2027": 3.7,
       "aliases": [
         "Тверь"
       ],
@@ -2646,12 +2673,16 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 7.112,
+          "status": "approved",
           "pm": 19822,
           "pmConfirmed": true,
-          "kPm": 1.0
+          "kPm": 3.7
         }
+      },
+      "note": {
+        "ru": "По Закону Тверской области от 27.11.2026 № 73-ЗО на 2027 г.: коэфф. патента 7,112 и коэфф. к ПМ 3,7 (73 341,40 ₽/чел).",
+        "tg": "Тибқи Қонуни вилояти Твер аз 27.11.2026 № 73-ЗО барои соли 2027: коэфф. патент 7,112 ва коэфф. ба ҲАЗ 3,7 (73 341,40 ₽/нафар)."
       }
     },
     {
@@ -2662,8 +2693,8 @@
       },
       "popular": false,
       "k2026": 3.08058,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 3.1167,
+      "k2027Status": "approved",
       "pm2026": 18560,
       "pm2027": 19822,
       "pm2027Confirmed": true,
@@ -2681,8 +2712,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 3.1167,
+          "status": "approved",
           "pm": 19822,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -2697,8 +2728,8 @@
       },
       "popular": false,
       "k2026": 7.330519,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 6.93058327,
+      "k2027Status": "approved",
       "pm2026": 18939,
       "pm2027": 20227,
       "pm2027Confirmed": true,
@@ -2715,8 +2746,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 6.93058327,
+          "status": "approved",
           "pm": 20227,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -2732,7 +2763,7 @@
       "popular": false,
       "k2026": 3.425,
       "k2027": 4.388,
-      "k2027Status": "draft",
+      "k2027Status": "approved",
       "pm2026": 18939,
       "pm2027": 20227,
       "pm2027Confirmed": true,
@@ -2750,7 +2781,7 @@
         },
         "2027": {
           "k": 4.388,
-          "status": "draft",
+          "status": "approved",
           "pm": 20227,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -2765,12 +2796,12 @@
       },
       "popular": false,
       "k2026": 2.1,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 2.45,
+      "k2027Status": "approved",
       "pm2026": 16856,
       "pm2027": 18002,
       "pm2027Confirmed": true,
-      "kPm2027": 1.0,
+      "kPm2027": 2.95,
       "aliases": [
         "Ульяновск"
       ],
@@ -2783,12 +2814,16 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 2.45,
+          "status": "approved",
           "pm": 18002,
           "pmConfirmed": true,
-          "kPm": 1.0
+          "kPm": 2.95
         }
+      },
+      "note": {
+        "ru": "Законами Ульяновской области от 27.11.2026 № 136-ЗО и № 135-ЗО на 2027 г.: коэфф. патента 2,45 и коэфф. к ПМ 2,95 (53 105,90 ₽/чел).",
+        "tg": "Бо қонунҳои вилояти Уляновск аз 27.11.2026 № 136-ЗО ва № 135-ЗО барои соли 2027: коэфф. патент 2,45 ва коэфф. ба ҲАЗ 2,95 (53 105,90 ₽/нафар)."
       }
     },
     {
@@ -2868,11 +2903,11 @@
       },
       "popular": false,
       "k2026": 2.93,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 3.33,
+      "k2027Status": "approved",
       "pm2026": 23674,
       "pm2027": 25284,
-      "pm2027Confirmed": false,
+      "pm2027Confirmed": true,
       "kPm2027": 1.0,
       "years": {
         "2026": {
@@ -2883,10 +2918,10 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 3.33,
+          "status": "approved",
           "pm": 25284,
-          "pmConfirmed": false,
+          "pmConfirmed": true,
           "kPm": 1.0
         }
       }
@@ -2899,12 +2934,12 @@
       },
       "popular": false,
       "k2026": 2.442,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 3.0,
+      "k2027Status": "approved",
       "pm2026": 31060,
       "pm2027": 33172,
-      "pm2027Confirmed": false,
-      "kPm2027": 1.0,
+      "pm2027Confirmed": true,
+      "kPm2027": 3.0,
       "years": {
         "2026": {
           "k": 2.442,
@@ -2914,12 +2949,16 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 3.0,
+          "status": "approved",
           "pm": 33172,
-          "pmConfirmed": false,
-          "kPm": 1.0
+          "pmConfirmed": true,
+          "kPm": 3.0
         }
+      },
+      "note": {
+        "ru": "По Закону НАО от 26.11.2026 № 237-оз на 2027 г.: коэфф. патента 3,0 и коэфф. к ПМ 3,0 (99 516 ₽/чел).",
+        "tg": "Тибқи Қонуни ОМ Ненетс аз 26.11.2026 № 237-оз барои соли 2027: коэфф. патент 3,0 ва коэфф. ба ҲАЗ 3,0 (99 516 ₽/нафар)."
       }
     },
     {
@@ -2960,8 +2999,8 @@
         }
       },
       "note": {
-        "ru": "Коэффициент к ПМ 2,8 на 2027 г. (64 360,80 ₽/чел) одобрен правительством ХМАО — Югры и внесён в Думу округа.",
-        "tg": "Коэффисиенти 2,8 ба ҲАЗ барои соли 2027 (64 360,80 ₽/нафар) аз ҷониби ҳукумати ХМАО — Югра тасдиқ шуда, ба Думаи округ пешниҳод гардидааст."
+        "ru": "По Закону ХМАО — Югры от 04.12.2026 № 101-ОЗ коэффициент к ПМ на 2027 г. составляет 2,8 (64 360,80 ₽/чел).",
+        "tg": "Тибқи Қонуни ХМАО — Югра аз 04.12.2026 № 101-ОЗ коэффисиент ба ҲАЗ барои соли 2027 баробари 2,8 аст (64 360,80 ₽/нафар)."
       }
     },
     {
@@ -2972,8 +3011,8 @@
       },
       "popular": false,
       "k2026": 3.1,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 3.3,
+      "k2027Status": "approved",
       "pm2026": 49431,
       "pm2027": 52792,
       "pm2027Confirmed": true,
@@ -2987,8 +3026,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 3.3,
+          "status": "approved",
           "pm": 52792,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -3003,8 +3042,8 @@
       },
       "popular": false,
       "k2026": 5.426,
-      "k2027": null,
-      "k2027Status": "pending",
+      "k2027": 5.571,
+      "k2027Status": "approved",
       "pm2026": 25946,
       "pm2027": 27711,
       "pm2027Confirmed": true,
@@ -3025,8 +3064,8 @@
           "kPm": 1.0
         },
         "2027": {
-          "k": null,
-          "status": "pending",
+          "k": 5.571,
+          "status": "approved",
           "pm": 27711,
           "pmConfirmed": true,
           "kPm": 1.0
@@ -3111,7 +3150,7 @@
       "k2027Status": "pending",
       "pm2026": 18371,
       "pm2027": 19620,
-      "pm2027Confirmed": false,
+      "pm2027Confirmed": true,
       "kPm2027": 1.0,
       "specialPatentRegime": true,
       "years": {
@@ -3126,7 +3165,7 @@
           "k": null,
           "status": "pending",
           "pm": 19620,
-          "pmConfirmed": false,
+          "pmConfirmed": true,
           "kPm": 1.0
         }
       }
@@ -3143,7 +3182,7 @@
       "k2027Status": "pending",
       "pm2026": 18371,
       "pm2027": 19620,
-      "pm2027Confirmed": false,
+      "pm2027Confirmed": true,
       "kPm2027": 1.0,
       "specialPatentRegime": true,
       "years": {
@@ -3158,7 +3197,7 @@
           "k": null,
           "status": "pending",
           "pm": 19620,
-          "pmConfirmed": false,
+          "pmConfirmed": true,
           "kPm": 1.0
         }
       }
